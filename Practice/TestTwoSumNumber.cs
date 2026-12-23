@@ -19,7 +19,8 @@ public class TestTwoSumNumber
             }
             else
             {
-                d.Add(num[i],i);
+                d[num[i]]=i;
+                Console.WriteLine($"{num[i]},{i}");
             }
             
         }

@@ -58,7 +58,7 @@ public class Anagram
             else
                 d[currentChar]--;
             
-            if(d[currentChar] < 0)
+            if(d[currentChar] < 0) // if the count goes below zero, it means t has more of that char than s
                 return false;
 
         }
